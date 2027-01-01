@@ -14,7 +14,7 @@ This skill is mandatory on EVERY AI Studio session: research, audit, story study
 
 ## 1. Setup — before first prompt (60 seconds, never skip)
 1. New session per mission (never pollute old chat); title it `MISSION — date`.
-2. Model: strongest available shown on screen (Helium when present); record exact model name + account (`moaazexpert@gmail.com` default). Never claim Helium if screen shows another model.
+2. Model: strongest available shown on screen (Helium when present); record exact model name + account used. Never claim Helium if screen shows another model.
 3. **Thinking level — smart choice by task size/complexity (declare level + why in one line):**
 
 | Level | When | Examples |
